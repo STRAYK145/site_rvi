@@ -1,0 +1,36 @@
+#mainCarousel .carousel-item img {
+  height: 400px;
+  object-fit: cover;
+}
+
+#logoNNN {
+  color: white;
+  transition-duration: 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+#logoNNN:hover {
+  scale: 1.04;
+
+}
+
+#logoNNN:active {
+  color: #8f8f8f;
+}
+
+
+.pena {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  transition-duration: 0.2s;
+}
+
+.pena:hover {
+  color: #dbdbdb;
+}
+
+.pena:active {
+  color: #8f8f8f;
+}
