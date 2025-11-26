@@ -1,0 +1,73 @@
+// ===== Переменные =====
+@white:        white;
+@pena-hover:   #dbdbdb;
+@active-gray:  #8f8f8f;
+
+
+// ===== Карусель =====
+#mainCarousel {
+  .carousel-item {
+    img {
+      height: 400px;
+      object-fit: cover;
+    }
+  }
+}
+
+
+// ===== Логотип =====
+#logoNNN {
+  color: @white;
+  transition-duration: 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+
+  &:hover {
+    transform: scale(1.04);
+  }
+
+  &:active {
+    color: @active-gray;
+  }
+}
+
+
+// ===== Элемент pena =====
+.pena {
+  color: @white;
+  cursor: pointer;
+  text-decoration: none;
+  transition-duration: 0.2s;
+
+  &:hover {
+    color: @pena-hover;
+  }
+
+  &:active {
+    color: @active-gray;
+  }
+}
+
+
+// ===== Анимация fade-in =====
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+// ===== Карточки =====
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+  }
+}
